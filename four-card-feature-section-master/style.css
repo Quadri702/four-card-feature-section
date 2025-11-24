@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.5rem;
+  font-family: "Poppins", sans-serif;
+  display: grid;
+  place-content: center;
+  /* height: 100vh; */
+  background-color: hsla(210, 6%, 44%, 0.1);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+header {
+  text-align: center;
+  color: hsl(234, 12%, 34%);
+}
+
+.reliable {
+  font-size: 3rem;
+  color: hsl(212, 6%, 44%);
+}
+
+.paragraph {
+  font-weight: 600;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 2rem;
+  position: relative;
+}
+
+.box {
+  width: 30rem;
+  height: 20rem;
+  background-color: hsl(0, 0%, 100%);
+  padding: 2rem;
+  position: relative;
+  box-shadow: 5px 5px 5px hsl(212, 6%, 44%);
+}
+
+h2 {
+  font-weight: 600;
+  color: hsl(234, 12%, 34%);
+}
+
+.text {
+  color: hsl(212, 6%, 44%);
+}
+
+img {
+  width: 4rem;
+  position: absolute;
+  top: 70%;
+  left: 80%;
+}
+
+.supervisor {
+  border-top: 5px solid hsl(180, 62%, 55%);
+  grid-column: 1/2;
+  grid-row: 2/3;
+  bottom: 50%;
+}
+
+.team {
+  border-top: 5px solid hsl(0, 78%, 62%);
+  grid-column: 2/3;
+  grid-row: 1/2;
+}
+
+.karma {
+  border-top: 5px solid hsl(34, 97%, 64%);
+  grid-column: 2/3;
+  grid-row: 3/4;
+  position: absolute;
+  bottom: 100%;
+}
+
+.calculator {
+  border-top: 5px solid hsl(212, 86%, 64%);
+  grid-column: 3/4;
+  grid-row: 2/3;
+  bottom: 50%;
+}
+
+@media (max-width: 37.5em) {
+  html {
+    font-size: 62.5%;
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    padding: 0 2.5rem;
+  }
+
+  header {
+    margin-bottom: 2rem;
+  }
+
+  .reliable {
+    font-size: 2.5rem;
+    color: hsl(212, 6%, 44%);
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  .paragraph {
+    font-size: 1.6rem;
+  }
+
+  .paragraph br {
+    display: none;
+  }
+
+  .card {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .box {
+    width: 32rem;
+    height: 25rem;
+    position: static;
+  }
+
+  h2 {
+    font-weight: 600;
+    color: hsl(234, 12%, 34%);
+  }
+
+  .text {
+    color: hsl(212, 6%, 44%);
+  }
+
+  img {
+    position: static;
+    margin-left: 20rem;
+    margin-top: 5rem;
+  }
+
+  .karma {
+    border-top: 5px solid hsl(34, 97%, 64%);
+    position: static;
+  }
+}
